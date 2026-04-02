@@ -3,6 +3,10 @@ import reactLogo from './assets/react.svg'
 import viteLogo from '/vite.svg'
 import './App.css'
 
+ const url = import.meta.env.VITE_DEVURL
+
+console.log(url,'git env')
+
 function App() {
   const [count, setCount] = useState(0)
 
